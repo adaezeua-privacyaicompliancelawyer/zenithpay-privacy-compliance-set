@@ -1,6 +1,6 @@
 # ZenithPay Privacy Compliance Set
 
-A full data protection programme for a fictional fintech group operating in Ireland, the UK and Nigeria. Ten documents, built the way an in-house privacy lead or outsourced DPO would build them, all describing the same company, systems and data flows.
+A full data protection and AI governance programme for a fictional fintech group operating in Ireland, the UK and Nigeria. Ten documents build the programme, the way an in-house privacy lead or outsourced DPO would build them. Two more test it: a reply to the regulator after a breach, and an internal audit of the AI management system. All twelve describe the same company, systems and data flows.
 
 ZenithPay is the same company as in my [AI System Inventory and Classification Engine](https://github.com/adaezeua-privacyaicompliancelawyer/ai_system_inventory_classification). There I inventoried its AI systems; here I build its privacy programme around them.
 
@@ -19,6 +19,13 @@ ZenithPay is the same company as in my [AI System Inventory and Classification E
 | 09 | [Data Protection Policy and Retention Schedule](./09-Data-Protection-Policy-and-Retention-Schedule.pdf) | Internal rules for staff, and retention periods traced back to the record of processing |
 | 10 | [Acceptable Use of AI Policy](./10-Acceptable-Use-of-AI-Policy.pdf) | Rules for staff using AI tools, and the approval route for AI systems the business relies on |
 
+## After the set: the regulator and the auditor
+
+| | Document | What it shows |
+|---|---|---|
+| 11 | [Response to the DPC: VerifyStack Incident](./11-Response-to-the-DPC-VerifyStack-Incident.pdf) | The breach rehearsed in document 07 happens. ZenithPay answers a section 132 information notice, with a privileged internal note on what to concede, what to defend and how the Art 83(2) factors fall |
+| 12 | [ISO 42001 Internal Audit Report](./12-ISO-42001-Internal-Audit-Report.pdf) | An internal audit of the AI management system against ISO/IEC 42001:2023 before certification. It finds two major nonconformities, including in the work above |
+
 ## Judgment calls worth discussing
 
 - **The AI Act may not apply to the credit model at launch.** The Digital Omnibus (Regulation (EU) 2026/1744) moved the Annex III high-risk rules to 2 December 2027, and amended Art 111(2) so that systems already in use are caught only after a significant design change. The DPIA recommends building to the rules anyway, because retraining on Irish data will likely be that change.
@@ -27,6 +34,8 @@ ZenithPay is the same company as in my [AI System Inventory and Classification E
 - **Remittance transfers rely on SCCs and the IDTA, not the Art 49 contract derogation,** because the transfers are regular, not occasional.
 - **Nigerian outbound transfers are marked as pending NDPC approval.** This follows the reasoning in my [EU-Nigeria Data Corridor note](https://github.com/adaezeua-privacyaicompliancelawyer/eu-nigeria-data-corridor).
 - **The vendor may not train its models on our customers' biometric data.** For that use it would be a controller, and no Art 9 condition covers it.
+- **Concede what the regulator will find anyway.** The DPC response admits two failings, with fixes already in place, to protect credibility on the points it defends.
+- **Training a model on personal data is a use.** The audit's biggest finding is that the attrition model was trained on employee data before any impact assessment, because the trigger was set at deployment.
 
 ## Basis
 
@@ -34,6 +43,6 @@ The company, people, vendors and figures are invented. The law is real and curre
 
 ## Let's talk
 
-If you would have made any of these calls differently, I'd like to hear it. Reach me on [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a).
+If you would have made any of these calls differently, or graded any of the audit findings another way, I'd like to hear it. Reach me on [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a).
 
 Adaeze Ann Udebuana, Barrister-at-Law (Nigeria), CIPP/E, AIGP
