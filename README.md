@@ -2,6 +2,8 @@
 
 A full data protection and AI governance programme for a fictional fintech group operating in Ireland, the UK and Nigeria. Ten documents build the programme, the way an in-house privacy lead or outsourced DPO would build them. Two more test it: a reply to the regulator after a breach, and an internal audit of the AI management system. Seven accountability records then show the programme running: the evidence a regulator asks for when it says "show me". All nineteen describe the same company, systems and data flows.
 
+**I'm glad to walk anyone through any document here and explain the calls behind it.** [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
+
 ZenithPay is the same company as in my [AI System Inventory and Classification Engine](https://github.com/adaezeua-privacyaicompliancelawyer/ai_system_inventory_classification). There I inventoried its AI systems; here I build its privacy programme around them.
 
 ## The documents
@@ -15,7 +17,7 @@ ZenithPay is the same company as in my [AI System Inventory and Classification E
 | 05 | [International Transfer Map](./05-International-Transfer-Map.pdf) | 13 transfer routes across Ireland, the UK, Nigeria, Ghana, Kenya and the US, and the mechanism each relies on |
 | 06 | [Data Subject Rights Procedure](./06-Data-Subject-Rights-Procedure.pdf) | Deadlines under three regimes and the hard cases: erasure against AML retention, tipping off, access requests in disputes |
 | 07 | [Personal Data Breach Response Plan](./07-Personal-Data-Breach-Response-Plan.pdf) | Notification to the DPC, ICO and NDPC alongside DORA and other financial regulators, with a worked vendor breach |
-| 08 | [Privacy Notice](./08-Privacy-Notice.pdf) | Written for customers to actually read |
+| 08 | [Privacy Notice](./08-Privacy-Notice.pdf) | A plain-language notice for customers |
 | 09 | [Data Protection Policy and Retention Schedule](./09-Data-Protection-Policy-and-Retention-Schedule.pdf) | Internal rules for staff, and retention periods traced back to the record of processing |
 | 10 | [Acceptable Use of AI Policy](./10-Acceptable-Use-of-AI-Policy.pdf) | Rules for staff using AI tools, and the approval route for AI systems the business relies on |
 
@@ -26,9 +28,9 @@ ZenithPay is the same company as in my [AI System Inventory and Classification E
 | 11 | [Response to the DPC: VerifyStack Incident](./11-Response-to-the-DPC-VerifyStack-Incident.pdf) | The breach rehearsed in document 07 happens. ZenithPay answers a section 132 information notice, with a privileged internal note on what to concede, what to defend and how the Art 83(2) factors fall |
 | 12 | [ISO 42001 Internal Audit Report](./12-ISO-42001-Internal-Audit-Report.pdf) | An internal audit of the AI management system against ISO/IEC 42001:2023 before certification. It finds two major nonconformities, including in the work above |
 
-## Accountability records: showing the programme works
+## Accountability records
 
-Art 5(2) GDPR requires a controller to demonstrate compliance, not just claim it. These seven records are that evidence, kept as at 30 June 2027, the date of the audit. They are written as working records kept by different owners, and they show problems being found and fixed as well as things going right.
+Art 5(2) GDPR puts the burden on the controller to show it complies. These seven records are what ZenithPay would show, as they stood on 30 June 2027, the date of the audit. Each is kept by a different owner, and they record the problems found as well as the things that worked.
 
 | | Record | What it shows |
 |---|---|---|
@@ -40,26 +42,26 @@ Art 5(2) GDPR requires a controller to demonstrate compliance, not just claim it
 | 18 | [DPO Terms of Reference](./18-DPO-Terms-of-Reference.pdf) | Tasks, independence, reporting and conflicts of interest for the three DPOs, under Arts 37 to 39 and the NDPA |
 | 19 | [Policy Attestation and Compliance Monitoring](./19-Policy-Attestation-and-Compliance-Monitoring.xlsx) | Whether staff have read the policies, and ten tests of whether key controls work in practice, two of which failed |
 
-## Judgment calls worth discussing
+## Points I expect to be challenged on
 
-- **The AI Act may not apply to the credit model at launch.** The Digital Omnibus (Regulation (EU) 2026/1744) moved the Annex III high-risk rules to 2 December 2027, and amended Art 111(2) so that systems already in use are caught only after a significant design change. The DPIA recommends building to the rules anyway, because retraining on Irish data will likely be that change.
-- **The model was trained on Nigerian merchants.** Using it on Irish applicants without testing is the biggest risk in the DPIA. The answer is three months in shadow mode before it decides anything.
-- **"The model only produces a score" is not a way out of Art 22.** SCHUFA (C-634/21) closed that door.
-- **Remittance transfers rely on SCCs and the IDTA, not the Art 49 contract derogation,** because the transfers are regular, not occasional.
-- **Nigerian outbound transfers are marked as pending NDPC approval.** This follows the reasoning in my [EU-Nigeria Data Corridor note](https://github.com/adaezeua-privacyaicompliancelawyer/eu-nigeria-data-corridor).
-- **The vendor may not train its models on our customers' biometric data.** For that use it would be a controller, and no Art 9 condition covers it.
-- **Concede what the regulator will find anyway.** The DPC response admits two failings, with fixes already in place, to protect credibility on the points it defends.
-- **Training a model on personal data is a use.** The audit's biggest finding is that the attrition model was trained on employee data before any impact assessment, because the trigger was set at deployment.
-- **Most breaches are small, and most are not reported.** The breach register's value is in the reasons recorded for not notifying, which is what a regulator tests.
-- **The DPO advises; the business decides and owns the risk.** Where the DPO's advice was not followed, the log names who accepted the risk and why. The DPO never signs a risk acceptance.
-- **Legitimate interests is weak in employment.** The attrition model fails its assessment because staff cannot freely object to their employer.
+- The AI Act may not apply to the credit model at launch. The Digital Omnibus (Regulation (EU) 2026/1744) moved the Annex III high-risk rules to 2 December 2027, and amended Art 111(2) so that systems already in use are caught only after a significant design change. The DPIA recommends building to the rules anyway, because retraining on Irish data will likely be that change.
+- The model was trained on Nigerian merchants. Using it on Irish applicants without testing is the biggest risk in the DPIA. The answer is three months in shadow mode before it decides anything.
+- "The model only produces a score" is not a way out of Art 22. SCHUFA (C-634/21) closed that door.
+- Remittance transfers rely on SCCs and the IDTA, not the Art 49 contract derogation, because the transfers are regular, not occasional.
+- Nigerian outbound transfers are marked as pending NDPC approval. This follows the reasoning in my [EU-Nigeria Data Corridor note](https://github.com/adaezeua-privacyaicompliancelawyer/eu-nigeria-data-corridor).
+- The vendor may not train its models on our customers' biometric data. For that use it would be a controller, and no Art 9 condition covers it.
+- Concede what the regulator will find anyway. The DPC response admits two failings, with fixes already in place, to protect credibility on the points it defends.
+- Training a model on personal data is a use. The audit's biggest finding is that the attrition model was trained on employee data before any impact assessment, because the trigger was set at deployment.
+- Most breaches are small, and most are not reported. The breach register's value is in the reasons recorded for not notifying, which is what a regulator tests.
+- The DPO advises; the business decides and owns the risk. Where the DPO's advice was not followed, the log names who accepted the risk and why. The DPO never signs a risk acceptance.
+- Legitimate interests is weak in employment. The attrition model fails its assessment because staff cannot freely object to their employer.
 
 ## Basis
 
-The company, people, vendors and figures are invented. The law is real and current at December 2026: the GDPR and Irish Data Protection Act 2018, the UK GDPR as amended by the Data (Use and Access) Act 2025, the Nigeria Data Protection Act 2023 and GAID 2025, the EU AI Act as amended by the Digital Omnibus, DORA, and the AML laws of all three countries. Editable versions of every document are kept in Google Docs.
+The company, people, vendors and figures are invented. The law is real and current at December 2026: the GDPR and Irish Data Protection Act 2018, the UK GDPR as amended by the Data (Use and Access) Act 2025, the Nigeria Data Protection Act 2023 and GAID 2025, the EU AI Act as amended by the Digital Omnibus, DORA, and the AML laws of all three countries.
 
-## Let's talk
+## Contact
 
-If you would have made any of these calls differently, or graded any of the audit findings another way, I'd like to hear it. Reach me on [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a).
+If you would have made a different call anywhere in the set, or graded an audit finding another way, tell me. [LinkedIn](https://www.linkedin.com/in/adaeze-udebuana-cipp-e-aigp-b4099316a)
 
 Adaeze Ann Udebuana, Barrister-at-Law (Nigeria), CIPP/E, AIGP
