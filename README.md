@@ -38,7 +38,7 @@ Art 5(2) GDPR puts the burden on the controller to show it complies. These seven
 | 14 | [Legitimate Interests Assessments](./14-Legitimate-Interests-Assessments.pdf) | The three-part test for every activity relying on Art 6(1)(f). Three pass only with conditions or a change to the data; the attrition model fails |
 | 15 | [Personal Data Breach Register](./15-Personal-Data-Breach-Register.xlsx) | Seven breaches over 18 months, most of them small and unreported, each with the reasons for the notification decision under the GDPR, UK GDPR and NDPA, and the DORA and other clocks run alongside |
 | 16 | [Training Plan and Record](./16-Training-Plan-and-Record.xlsx) | Role-based training tied to specific risks in the other documents, and completion with the gaps the audit found |
-| 17 | [DPO Advice and Decision Log](./17-DPO-Advice-and-Decision-Log.xlsx) | Twelve matters, including advice not followed with a named risk owner, and a case where the DPO was consulted too late |
+| 17 | [DPO Advice and Decision Log](./17-DPO-Advice-and-Decision-Log.xlsx) | Thirteen matters, including advice not followed with a named risk owner, and a case where the DPO was consulted too late |
 | 18 | [DPO Terms of Reference](./18-DPO-Terms-of-Reference.pdf) | Tasks, independence, reporting and conflicts of interest for the three DPOs, under Arts 37 to 39 and the NDPA |
 | 19 | [Policy Attestation and Compliance Monitoring](./19-Policy-Attestation-and-Compliance-Monitoring.xlsx) | Whether staff have read the policies, and ten tests of whether key controls work in practice, two of which failed |
 
