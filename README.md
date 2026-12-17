@@ -14,7 +14,7 @@ ZenithPay is the same company as in my [AI System Inventory and Classification E
 | 02 | [Record of Processing Activities](./02-Record-of-Processing-Activities.xlsx) | 19 controller and 3 processor activities, with lawful bases under the GDPR, UK GDPR and NDPA side by side |
 | 03 | [DPIA: ZenithCredit Pilot in Ireland](./03-DPIA-ZenithCredit-Ireland-Pilot.pdf) | AI credit scoring of Irish sole traders: Art 22, the AI Act high-risk rules after the Digital Omnibus, a fundamental rights assessment and an 11-item risk register |
 | 04 | [Data Processing Agreement: VerifyStack](./04-Data-Processing-Agreement-VerifyStack.pdf) | An Art 28 agreement with a US biometric KYC vendor, with a note on the seven points negotiated away from the vendor's standard terms |
-| 05 | [International Transfer Map](./05-International-Transfer-Map.pdf) | 13 transfer routes across Ireland, the UK, Nigeria, Ghana, Kenya and the US, and the mechanism each relies on |
+| 05 | [International Transfer Map](./05-International-Transfer-Map.pdf) | 14 transfer routes across Ireland, the UK, Nigeria, Ghana, Kenya and the US, and the mechanism each relies on |
 | 06 | [Data Subject Rights Procedure](./06-Data-Subject-Rights-Procedure.pdf) | Deadlines under three regimes and the hard cases: erasure against AML retention, tipping off, access requests in disputes |
 | 07 | [Personal Data Breach Response Plan](./07-Personal-Data-Breach-Response-Plan.pdf) | Notification to the DPC, ICO and NDPC alongside DORA and other financial regulators, with a worked vendor breach |
 | 08 | [Privacy Notice](./08-Privacy-Notice.pdf) | A plain-language notice for customers |
@@ -50,7 +50,7 @@ Art 5(2) GDPR puts the burden on the controller to show it complies. These seven
 - Remittance transfers rely on SCCs and the IDTA, not the Art 49 contract derogation, because the transfers are regular, not occasional.
 - Nigerian outbound transfers are marked as pending NDPC approval. This follows the reasoning in my [EU-Nigeria Data Corridor note](https://github.com/adaezeua-privacyaicompliancelawyer/eu-nigeria-data-corridor).
 - The vendor may not train its models on our customers' biometric data. For that use it would be a controller, and no Art 9 condition covers it.
-- Concede what the regulator will find anyway. The DPC response admits two failings, with fixes already in place, to protect credibility on the points it defends.
+- Concede what the regulator will find anyway. The DPC response admits three failings, with fixes already in place, to protect credibility on the points it defends.
 - Training a model on personal data is a use. The audit's biggest finding is that the attrition model was trained on employee data before any impact assessment, because the trigger was set at deployment.
 - Most breaches are small, and most are not reported. The breach register's value is in the reasons recorded for not notifying, which is what a regulator tests.
 - The DPO advises; the business decides and owns the risk. Where the DPO's advice was not followed, the log names who accepted the risk and why. The DPO never signs a risk acceptance.
